@@ -1,0 +1,131 @@
+[
+  {
+    "id": "4c0ce660-baeb-4877-b910-c5def5eaddc9",
+    "name": "man_dramatic_lighting_portrait",
+    "image": "/trending-images/man_dramatic_lighting_portrait.jpg",
+    "prompt": "Create a moody studio shot from your uploaded photo. Cast a golden orange spotlight, creating a glowing halo behind the image on the wall. The warm light will soften the face and upper body, like a sunset, while casting a dark shadow to the right. Style to suit the person: go for a black tone, a blazer, close your eyes and tilt your chin slightly up at a 45-degree angle.",
+    "person": 1,
+    "type": "Cinematic"
+  },
+  {
+    "id": "b1f3c8e2-1f3e-4f0a-8f7d-5c6e2e4f9a2b",
+    "name": "student_golden_hour_desk",
+    "image": "/trending-images/student_golden_hour_desk.jpg",
+    "prompt": "Original Face, cinematic portrait with a somber feel features a young Asian man in a dimly lit, vintage classroom. The camera is shot from a distance, with a small section of the chair's back visible in front, as if the photographer was taking the portrait discreetly or in a quiet moment. Soft, golden-yellow lighting reflects from a small window or gap in the right wall, forming diagonal lines of light that fall directly on the man's face, creating a dramatic and emotional contrast. The man sits alone in a chair, his feet resting on the desk, with a relaxed and cool expression, as if lost in thought. He has messy, yet natural Korean-style Comma-style hair. He wears an oversized army green Sweater, cream-colored cargo pants, Converse sneakers, and red headphones. He has a bag hanging from the chair, but it blends harmoniously with the warm light surrounding him. Behind him is an off-white wall with sticky notes labeled \"Rhey\" notices, duty schedules, and So on, and a photo at the top. There are also a few decorations or furnishings typical of a college classroom. Reinforcing a nostalgic and contemplative feel, like a frozen moment in time. Soft golden hues of light blend with the dark shadows in the room, creating a quiet, warm, and slightly wistful atmosphere, reminiscent of a scene from a Japanese indie film at dusk or early morning. The overall atmosphere suggests an intimate, introspective moment in silence. All image elements are rendered without bokeh, with even sharpness from foreground to background. The visual texture contains noticeable noise and grain, reminiscent of the results of analog 35mm film cameras like the Canon AE-1 or retro digital simulations using the Fujifilm X100V with \"Classic Chrome\" film simulation. Possible camera settings: ISO 1600, f/5.6 aperture, 1/60s shutter speed, with a warm white balance to maintain the natural golden light in the room. The grain effect can come from ISO 400 film or the digital grain feature intentionally activated to add cinematic character and nostalgia. 3:4",
+    "person": 1,
+    "type": "Cinematic"
+  },
+  {
+    "id": "d2f7e8b1-3c4a-4e5b-9f6d-7e8f9a0b1c2d",
+    "name": "man_newspaper_milan_duomo",
+    "image": "/trending-images/man_newspaper_milan_duomo.jpg",
+    "prompt": "A hyper-realistic editorial street fashion photograph of a male supermodel (use provided photo, keep a consistent face identity and don't change facial features) holding an oversized newspaper in front of him, leaning casually against a black lamp post on a stone-paved sidewalk in front of a grand and majestic neo-gothic European building with details ornate spires and arched windows.\nShot from a dramatic extreme low-angle ground-level wide-angle perspective, the camera looks upward emphasizing the sneakers and wide beige corduroy pants dominate the foreground in razor-sharp detail, while his intense, focused face stays crisply in focus above.\nFashion-forward styling with layered casual streetwear, natural daylight, sharp shadows, crisp details, ultra-detailed textures, cinematic composition. 9:16 aspek ratio",
+    "person": 1,
+    "type": "Cinematic"
+  },
+
+  {
+    "id": "e3f8g9h2-4d5e-6f7g-8h9i-0j1k2l3m4n5o",
+    "name": "male_portrait_shadow_door",
+    "image": "/trending-images/male_portrait_shadow_door.jpg",
+    "prompt": "Using the uploaded photo as reference for facial features, pose, and identity, generate a hyperrealistic editorial-style portrait of the same person standing in a doorway. The person wears a white oversized short-sleeve t-shirt and dark gray pants. Their posture is relaxed, with a contemplative or introspective expression. A strong, focused beam of sunset-colored light streams through a window from an adjacent room, intensely illuminating only the person's body, face, and white shirt while leaving the walls and doorway in deep shadow. The light creates a tight pool of illumination around the subject. The background remains dark with minimal visible details. The lighting creates extreme contrast—the subject appears almost as a silhouette with brilliant highlights on skin and fabric against near-black surroundings. Lighting: tight, focused sunset beam, directional and cinematic. The light source should create a spotlight effect specifically on the person, with walls receiving minimal illumination. Camera simulation: full-frame DSLR, 50mm lens, f/1.8 aperture, ISO 200. Shallow depth of field to isolate the subject. Skin texture should be natural and detailed, with brilliant warm highlights on face and torso. Style: editorial portrait with poetic and dramatic undertones. The image should evoke quiet strength and isolation. Color grading: warm sunset tones with a matte finish. Preserve skin realism while enhancing the intense golden glow on the subject only. Atmosphere: contemplative, cinematic, and intimate. The subject should feel like a solitary figure spotlit in darkness. cinematic lighting, high contrast, dramatic shadows, golden hour, spotlight effect, moody atmosphere, chiaroscuro --v 6.0 --style raw --rw 1.5 --ar 3:4",
+    "person": 1,
+    "type": "Cinematic"
+  },
+  {
+    "id": "f4g5h6i7-8j9k-0l1m-2n3o-4p5q6r7s8t9u",
+    "name": "man_blue_shirt_urban",
+    "image": "/trending-images/man_blue_shirt_urban.jpg",
+    "prompt": "Foto film 35mm dengan butiran film bening, dengan gaya editorial bergaya tapi tetap menjaga kealamian.\nmengenakan kemeja biru muda kebesaran, yang berbalik untuk melihat ke belakang, matanya sedikit miring, ekspresinya tenang sekaligus menggugah. Rambut alami, sedikit kusut, menangkap cahaya di bawah sinar matahari.\nPemandangan sekitar: Sinar matahari bersinar dari satu sisi, menciptakan area terang di wajah dan kemeja, kontras dengan latar belakang gelap di belakang. Cahaya berkedip-kedip dari matahari menembus dedaunan yang dipantulkan, menonjolkan karakter di tengah ruang perkotaan yang mengaburkan latar belakang.\nKomposisi: karakternya kecil, hanya memakan sekitar 50-55% bingkai, sebagian besar area pemandangan menekankan cahaya dan ke dalaman ruang di belakang.\nGamut warna: cerah bening, menjaga biru - abu-abu - putih alami, tidak kekuningan. Kualitas film 35mm dengan film butiran bening, cahaya kuat membangkitkan getaran editorial mode mewah tetapi tetap dekat dan sinematik. Tanpa mengubah wajah asli.",
+    "person": 1,
+    "type": "Cinematic"
+  },
+  {
+    "id": "g5h6i7j8-9k0l-1m2n-3o4p-5q6r7s8t9u0v",
+    "name": "male_portrait_red_gel",
+    "image": "/trending-images/male_portrait_red_gel.jpg",
+    "prompt": "Create a Vertical portrait shot in 1080x1920 format, characterized by stark cinematic lighting and intense contrast. Captured with a slightly low, upward-facing angle that dramatizes the subject's jawline and neck, the composition evokes quiet dominance and sculptural elegance. The background is a deep, saturated crimson red, creating a bold visual clash with the model's luminous skin and dark wardrobe. Lighting is tightly directional, casting warm golden highlights on one side of the face while plunging the other into velvety shadow, emphasizing bone structure with almost architectural precision. wearing smart black suit and black shirt. shooting haft top body.",
+    "person": 1,
+    "type": "Cinematic"
+  },
+  {
+    "id": "h6i7j8k9-0l1m-2n3o-4p5q-6r7s8t9u0v1w",
+    "name": "man_night_payphone",
+    "image": "/trending-images/man_night_payphone.jpg",
+    "prompt": "A close-up portrait of the uploaded person [use reference image for the face without altering features], featuring healthy-looking skin. Nighttime flash photo with strong contrast, Y2K aesthetic, and a red digital timestamp in the corner. The young man is at a public payphone, turning back toward the camera with a detached look. He wears a buggy oversized T-shirt and loose cargo jeans, one hand holding the phone. The urban background features blurred car lights, gritty textures, and raw early-2000s paparazzi energy. The style is hyper-realistic, cinematic, and editorial, with harsh flash lighting and vintage digital photo grain. —ar 3:4 —style raw —no text, watermark, distortion —use reference photo for face",
+    "person": 1,
+    "type": "Cinematic"
+  },
+  {
+    "id": "i7j8k9l0-1m2n-3o4p-5q6r-7s8t9u0v1w2x",
+    "name": "teen_portrait_stadium_lights",
+    "image": "/trending-images/teen_portrait_stadium_lights.jpg",
+    "prompt": "using this face, do not alter or enhance the face in any way: create a candid photo of a teenage boy with messy, fluffy brown hair. He's looking back over his shoulder with a slight smile like someone was calling him. He's outside at night, probably on a football field, because you can see the bright stadium lights and people in the background. You can also the reflection of strands hair due to the lights.",
+    "person": 1,
+    "type": "Cinematic"
+  },
+  {
+    "id": "j8k9l0m1-2n3o-4p5q-6r7s-8t9u0v1w2x3y",
+    "name": "woman_city_golden_hour",
+    "image": "/trending-images/woman_city_golden_hour.jpg",
+    "prompt": "Cinematic use my face 100% from upload photo editorial fashion portrait of a man walking on a city street at golden hour. He has wavy dark hair and a contemplative expression, hands in pockets, dressed in a textured dark knit sweater layered over a white shirt with loose gray trousers\nThe background shows tall blurred buildings and cars, with warm sunlight streaming through, casting soft flares and atmospheric haze. Ultra-realistic detail, moody yet refined atmosphere, quiet luxury, modern minimalism.\nHigh-end fashion campaign aesthetic, cinematic depth, warm golden tones",
+    "person": 1,
+    "type": "Cinematic"
+  },
+  {
+    "id": "k9l0m1n2-3o4p-5q6r-7s8t-9u0v1w2x3y4z",
+    "name": "man_umbrella_snow_winter",
+    "image": "/trending-images/man_umbrella_snow_winter.jpg",
+    "prompt": "A cinematic style portrait of a young man standing in the center of the frame, holding a black umbrella with a wooden handle. His clothing consisted of a thick black wool coat and a soft white scarf wrapped around his neck, creating a striking contrast. The setting was a wintry scene with heavy snowfall: large snowflakes were clearly visible in the foreground, blending in with the softer hazy flakes that formed a bokeh effect. Snow gently fell onto umbrellas and coats. The composition is symmetrical, with a dark and blurred background that highlights the subject in the foreground. Soft natural light with cool tones enhances the calm and elegant atmosphere. The image is captured with a portrait lens, 85mm focal length and wide aperture to create a shallow depth of field.",
+    "person": 1,
+    "type": "Cinematic"
+  },
+  {
+    "id": "l0m1n2o3-4p5q-6r7s-8t9u-0v1w2x3y4z5a",
+    "name": "man_newspaper_room_noir",
+    "image": "/trending-images/man_newspaper_room_noir.jpg",
+    "prompt": "Create a Photorealistic Hong Kong retro portrait of a handsome young man, and with authentic 1990s film look. Half-body. Subject leaning against newspaper-covered wall, gaze soft and Hair messy comma haircut, wearing Black t-shirt, wearing blue sunglasses, strands falling across face. Very little glossy lips, dewy skin. Narrow Hong Kong room, walls plastered with old yellowed Cantonese newspapers. Tungsten bulb glow with faint green spill. Shadows heavy, highlights bloom. --ar 4:5--s 250--raw. Use the reference foto, don't alter the face, make it identic 100%",
+    "person": 1,
+    "type": "Cinematic"
+  },
+  {
+    "id": "m1n2o3p4-5q6r-7s8t-9u0v-1w2x3y4z5a6b",
+    "name": "bnw_studio_profile_lightbeam",
+    "image": "/trending-images/bnw_studio_profile_lightbeam.jpg",
+    "prompt": "A dramatic black-and-white studio portrait. The subject is standing with their back facing the camera, upper body slightly turned to the side, head gently tilted down, face partially visible in profile. Expression is calm and introspective, giving a quiet, mysterious mood. Lighting setup: a single strong side light casts sharp contrast, with a clean horizontal beam of light cutting across the background wall. Most of the frame is in shadow, emphasizing silhouette and contours. Mood & atmosphere: minimalist, moody, cinematic, evoking elegance and solitude. The subject wears a dark jacket, blending int",
+    "person": 1,
+    "type": "Cinematic"
+  },
+  {
+    "id": "n2o3p4q5-6r7s-8t9u-0v1w-2x3y4z5a6b7c",
+    "name": "in_train_men",
+    "image": "/trending-images/in_train_men.jpg",
+    "prompt": "Use the uploaded photo without altering it. Create a 2160x3840 pixel (4K) image of a young man in an androgynous portrait style, sitting sideways on a subway train passenger seat near the door, with his head turned toward the camera. He is dressed in a loose white t-shirt featuring small “ryudy” text, an oversized white parachute jacket adorned with bright graphic emblems (including one labeled “ryudy”), loose black techwear cargo pants, and chunky black-and-white sneakers. The train’s interior is lit by cold greenish-white neon lights, creating an urban, melancholic mood, while the background shows blurred passengers and digital orange LED lights, emphasizing a sense of loneliness amidst the crowd. The visual style reflects an analog cinematic aesthetic with film grain, vintage color tones, and an atmosphere reminiscent of Japanese or Korean indie slice-of-life films. The aspect ratio is 9:16.",
+    "person": 1,
+    "type": "Cinematic"
+  },
+  {
+    "id": "o3p4q5r6-7s8t-9u0v-1w2x-3y4z5a6b7c8d",
+    "name": "men_sitting_shadow",
+    "image": "/trending-images/men_sitting_shadow.jpg",
+    "prompt": "Using the uploaded photo of the person while keeping their face and identity intact, create an image featuring them wearing a fitted white shirt with slightly rolled sleeves. They should be seated in a dark leather armchair within a minimalist room, with a deep shadowed wall in the background illuminated by a warm yellow beam of light. The model should adopt a relaxed pose, resting their hands under their chin with a thoughtful expression. The lighting should follow a chiaroscuro style, producing striking contrasts of warm highlights and deep shadows. Capture the scene from a mid-angle frontal shot, slightly tilted, to emphasize the dramatic fall of light.",
+    "person": 1,
+    "type": "Cinematic"
+  },
+  {
+    "id": "p4q5r6s7-8t9u-0v1w-2x3y-4z5a6b7c8d9e",
+    "name": "men_in_elevator",
+    "image": "/trending-images/men_in_elevator.jpg",
+    "prompt": "Edit the photo into a leisurely stand inside a modern-style elevator with reflective metal walls.he uses an all-black outfit: an oversize blazer and a long clana using sunglasses, and holding a cup of take-away. elegant and edgy style style with mysterious shades of dim lighting from the ceiling fluorescent lights creates a subtle shadow.",
+    "person": 1,
+    "type": "Cinematic"
+  },
+  {
+    "id": "q5r6s7t8-9u0v-1w2x-3y4z-5a6b7c8d9e0f",
+    "name": "Shadowed_Elegance",
+    "image": "/trending-images/Shadowed_Elegance.jpg",
+    "prompt": "A person standing indoors against a minimal studio backdrop. They wear a loose white blazer over a buttoned black shirt, paired with wide black trousers. The blazer has structured shoulders and flap pockets, while the black shirt inside adds contrast and elegance. Their right hand is raised, slightly touching their forehead as if shielding their eyes from the light, while the left hand rests casually in their pocket. Their hairstyle is slightly tousled, medium length, dark, and textured. Dramatic studio lighting casts a sharp rectangular light frame on the wall behind them, creating strong shadows that emphasize their silhouette. The mood is elegant, minimalist, and cinematic, with soft but contrast-rich tones, high-resolution fashion photography style.",
+    "person": 1,
+    "type": "Cinematic"
+  }
+]
