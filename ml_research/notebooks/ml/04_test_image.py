@@ -69,7 +69,13 @@ def predict_with_accuracy(img_path):
     model = FaceClassifier(num_classes).to(DEVICE)
     
     # Load Weights (Now architecture matches perfectly)
-    model.load_state_dict(torch.load(os.path.join(OUTPUT_PATH, 'face_model.pth'), weights_only=False))
+    model.load_state_dict(
+    torch.load(
+        os.path.join(OUTPUT_PATH, 'face_model.pth'),
+        map_location=torch.device("cpu")
+        )
+    )
+
     model.eval()
 
     # 4. Initialize Extractors
