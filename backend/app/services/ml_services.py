@@ -52,6 +52,9 @@ def predict_with_accuracy(img_path):
     if not os.path.exists(img_path):
         result["message"] = f"File not found: {img_path}"
         return result
+    
+    with open(img_path, "rb") as f:
+            face_base64 = base64.b64encode(f.read()).decode("utf-8")
 
     # 2️⃣ Load assets
     try:
@@ -135,5 +138,7 @@ def predict_with_accuracy(img_path):
             return result
 
     except Exception as e:
+        result["prediction"] = f"No Face detected"
         result["message"] = f"Prediction error: {e}"
+        result["image"] = face_base64
         return result

@@ -3,7 +3,7 @@
 import React, { useState, useRef } from "react";
 import Image from "next/image";
 import { Upload, Zap, Brain, Cpu } from "lucide-react";
-import "../app/styles/face.css";
+import "./styles/face.css";
 
 /* ---------- TYPES ---------- */
 type ApiResult = {
@@ -218,7 +218,7 @@ const VisionSynthesis = () => {
           <div className="results-button-container">
             <button className="flush-button" onClick={handleReset}>
               <Zap className="flush-icon" />
-              FLUSH MATRIX
+              TRY ANOTHER IMAGE
             </button>
           </div>
         </div>

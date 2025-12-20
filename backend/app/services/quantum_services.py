@@ -51,6 +51,8 @@ class PaperHybridClassifier(nn.Module):
 # =========================================================
 def predict_paper_style(img_path):
     result = {"status": "error", "message": "", "prediction": None, "confidence": None}
+    with open(img_path, "rb") as f:
+            face_base64 = base64.b64encode(f.read()).decode("utf-8")
 
     # 1️⃣ Check image exists
     if not os.path.exists(img_path):
@@ -114,5 +116,7 @@ def predict_paper_style(img_path):
 
     except Exception as e:
         # result["message"] = f"Prediction error: {e}"
+        result["prediction"] = f"No Face detected"
         result["message"] = "No face detected"
+        result["image"] = face_base64
         return result
