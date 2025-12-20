@@ -7,10 +7,7 @@ app = FastAPI()
 app.include_router(face_recognition_routes.router)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "https://quantum-computing-face-recognit-git-03cef9-kao-vichets-projects.vercel.app",
-        "http://localhost:3000",
-    ],
+    allow_origins=["*"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
