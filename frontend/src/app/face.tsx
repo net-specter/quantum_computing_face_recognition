@@ -62,7 +62,7 @@ const VisionSynthesis = () => {
       formData.append("file", imageFile); // 🔑 backend expects "file"
 
       const res = await fetch(
-        "http://127.0.0.1:8000/recognition/fetch_recognition",
+        "https://diadelphous-frightfully-olivia.ngrok-free.dev/recognition/fetch_recognition",
         {
           method: "POST",
           body: formData,
