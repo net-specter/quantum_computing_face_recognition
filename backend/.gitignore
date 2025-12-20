@@ -3,4 +3,5 @@ database/
 __pycache__/
 .env
 .venv/
+venv/
 app/__pycache__/
